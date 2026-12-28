@@ -1,0 +1,9 @@
+indicador,nombre,unidad,dimension,peso_dimension,peso_dentro
+internet,Hogares con internet fija,%,Conexión,0.25,1
+doctores,Doctores entre ocupados,por mil,Talento,0.25,0.333333
+tecnologia,Estudian tecnología presencial,por mil hab.,Talento,0.25,0.333333
+carreras,Carreras de IA y datos,por 100 mil,Talento,0.25,0.333333
+investigacion,Ciencia con IA,por 100 mil,Investigación,0.25,0.5
+becas,Becas en IA,por 100 mil,Investigación,0.25,0.5
+innovacion,Proyectos aplicados con IA,por 100 mil,Innovación,0.25,0.5
+empresas,Empresas digitales,por mil,Innovación,0.25,0.5

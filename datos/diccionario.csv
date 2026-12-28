@@ -1,0 +1,12 @@
+columna,descripcion,fuente,periodo
+codigo_region,Código de la región,SUBDERE,vigente
+region,Nombre corto de la región,,
+poblacion,Personas censadas,INE Censo 2024,2024
+ocupados,Personas ocupadas,INE Censo 2024,2024
+ocupados_con_doctorado,Personas ocupadas con grado de doctor,INE Censo 2024,2024
+hogares_internet_fija_pct,Porcentaje de hogares con internet fija,INE Censo 2024,2024
+matricula_tecnologia_presencial,Estudiantes presenciales del área Tecnología según región de la sede,SIES Mineduc,2025
+carreras_ia_datos,Programas distintos de IA o ciencia de datos con oferta vigente. Clasificados por nombre,SIES Mineduc,oferta vigente
+becas_posgrado_ia,Becas ANID de posgrado con mención explícita de IA según región de origen,ANID,2016-2025
+empresas_info_comunicaciones,Empresas del rubro J Información y comunicaciones,SII,2024
+empresas_total,Total de empresas,SII,2024
