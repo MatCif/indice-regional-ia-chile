@@ -202,3 +202,5 @@ Para probar otros pesos, cambia `datos/pesos.csv` y vuelve a correr los pasos 3,
 Matías Cifuentes Cifuentes. Es un trabajo personal y no representa la posición de ninguna institución.
 
 El código usa licencia MIT. Los datos y resultados elaborados aquí usan CC BY 4.0. Las fuentes originales mantienen sus propias condiciones.
+
+Si encuentras un error o quieres comentar algo, escríbeme a matiasalejandrocifuentes@gmail.com o abre un "Issue" en este repositorio.
