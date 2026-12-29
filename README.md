@@ -202,4 +202,4 @@ Matías Cifuentes Cifuentes. Es un trabajo personal y no representa la posición
 
 El código usa licencia MIT. Los datos y resultados elaborados aquí usan CC BY 4.0. Las fuentes originales mantienen sus propias condiciones.
 
-Si encuentras un error o quieres comentar algo, escríbeme a matiasalejandrocifuentes@gmail.com o abre un "Issue" en este repositorio.
+Si encuentras un error o quieres comentar algo, escríbeme a matcifuent@fen.uchile.cl o abre un "Issue" en este repositorio.
