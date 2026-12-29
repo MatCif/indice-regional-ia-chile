@@ -203,7 +203,8 @@ El dato más reciente disponible para cada fuente. Los proyectos y publicaciones
 
 Un puntaje solo no orienta una decisión. Por eso cada región tiene una ficha en `FICHAS.md`, generada desde los datos con las mismas reglas.
 
-- El perfil cruza los dos bloques. Una región está arriba si queda entre las 8 primeras en al menos dos tercios de las simulaciones, y abajo si eso pasa en un tercio o menos. Entre medio queda sin certeza.
+- El perfil cruza los dos bloques. Una región está arriba si queda entre las 8 primeras en al menos dos tercios de las simulaciones, y abajo si eso pasa en un tercio o menos. Entre medio queda sin perfil claro. Los nombres dicen "más" y "menos" porque el perfil es relativo: siempre habrá regiones en la mitad de abajo, y eso no significa que no tengan capacidades.
+- Las fortalezas son indicadores entre los 8 primeros puestos y las brechas están bajo el 8.º. Se muestran hasta tres de cada una. Así un 2.º lugar nacional no aparece como debilidad.
 - La firmeza depende de cuántos puestos abarca el rango: hasta 3 es alta, de 4 a 6 es media y más de 6 es baja. Es una convención propia.
 - Cada perfil trae una pregunta y no una recomendación, porque el índice muestra diferencias y no explica sus causas.
 

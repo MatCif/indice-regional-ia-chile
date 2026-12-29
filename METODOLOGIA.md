@@ -179,6 +179,7 @@ El índice completo se parece más a las publicaciones de IA que cualquiera de l
 - La clasificación de temas de OpenAlex es automática. Un trabajo que aplica IA a salud o a bosques puede quedar en esas áreas y no contarse.
 - Puede haber proyectos que usan IA y no lo dicen en el título ni en las palabras clave.
 - La región de un proyecto es la de ejecución que registra ANID, que puede ser distinta del lugar donde se usa.
+- Las fuentes ven mejor a las universidades que a las empresas. La IA que una empresa desarrolla con fondos propios, sin publicar ni pedir financiamiento público, no aparece. Un puntaje bajo en actividad no prueba que la industria de esa región esté atrasada en IA.
 - La región de una empresa es la de su casa matriz, lo que favorece a la Metropolitana.
 - La región de una beca es la de la casa central de la universidad. Los programas que se dictan en otra sede, como los de Chillán, no se ven en Ñuble.
 - Magallanes, Tarapacá, Atacama y Aysén no tienen programas con IA o ciencia de datos en el nombre.

@@ -28,12 +28,12 @@ def nivel(parte):
 
 
 PERFILES = {
-    ("arriba", "arriba"): ("Base y actividad", "¿Cómo se conecta lo que ya existe con los problemas de la región?"),
-    ("arriba", "abajo"): ("Base sin actividad", "¿Qué impide que esa base se convierta en proyectos de IA?"),
-    ("abajo", "arriba"): ("Actividad sin base", "¿Quiénes sostienen esa actividad y qué necesitan para que dure?"),
-    ("abajo", "abajo"): ("Poca base y poca actividad", "¿Conviene partir por la base o asociarse con una región que ya tenga capacidades?"),
+    ("arriba", "arriba"): ("Más base y más actividad", "¿Cómo se conecta lo que ya existe con los problemas de la región?"),
+    ("arriba", "abajo"): ("Más base y menos actividad", "¿Qué impide que esa base se convierta en más proyectos de IA?"),
+    ("abajo", "arriba"): ("Menos base y más actividad", "¿Quiénes sostienen esa actividad y qué necesitan para que dure?"),
+    ("abajo", "abajo"): ("Menos base y menos actividad", "¿Conviene partir por la base o asociarse con una región que ya tenga capacidades?"),
 }
-SIN_CERTEZA = ("Sin certeza", "Los datos no alcanzan para ubicarla. ¿Qué muestra cada indicador por separado?")
+SIN_CERTEZA = ("Sin perfil claro", "Los datos no alcanzan para ubicarla. ¿Qué muestra cada indicador por separado?")
 
 filas, md = [], []
 for k in r.index:
@@ -42,23 +42,25 @@ for k in r.index:
     perfil, pregunta = PERFILES.get((base, act), SIN_CERTEZA)
     ancho = f.puesto_hasta - f.puesto_desde
     firmeza = "alta" if ancho <= 2 else "media" if ancho <= 5 else "baja"
-    con_datos = p.loc[k][x.loc[k] > 0]
-    mejores = con_datos.sort_values(ascending=False).index[:3]
-    peores = con_datos.sort_values().index[:3]
+    # Primero manda el puesto entre las 16 regiones y después el valor de 0 a 100. Los que no tienen casos van aparte
+    orden = pd.DataFrame({"puesto": lugar.loc[k], "valor": -p.loc[k]}).sort_values(["puesto", "valor"])
+    con_datos = [i for i in orden.index if x.loc[k, i] > 0]
+    fortalezas = [i for i in con_datos if lugar.loc[k, i] <= 8][:3]
+    brechas = [i for i in con_datos[::-1] if lugar.loc[k, i] > 8][:3]
     sin_casos = [pesos.nombre[i].lower().replace(" ia", " IA") for i in x.columns if x.loc[k, i] == 0]
     texto = lambda i: f"{pesos.nombre[i].replace('Estudian tecnología presencial', 'Estudiantes de tecnología')} ({lugar.loc[k, i]}.º, {num(x.loc[k, i])} {pesos.unidad[i]})"
     pocos = n.loc[k, ["carreras", "becas", "investigacion", "innovacion"]].sum()
     filas.append({"region": k, "indice": f.indice, "categoria": f.categoria, "puesto_desde": f.puesto_desde,
                   "puesto_hasta": f.puesto_hasta, "firmeza": firmeza, "base": base, "actividad": act, "perfil": perfil,
-                  "mas_fuerte": pesos.nombre[mejores[0]], "mas_debil": pesos.nombre[p.loc[k].idxmin()],
+                  "mas_fuerte": pesos.nombre[orden.index[0]], "mas_debil": pesos.nombre[orden.index[-1]],
                   "pct_publicaciones_ia": esp.pct_publicaciones_ia[k], "pct_proyectos_ia": esp.pct_proyectos_ia[k],
                   "casos_de_ia": pocos, "pregunta": pregunta})
     md += [f"## {'Arica y Parinacota' if k == 'Arica' else k}", "",
            f"Índice {num(f.indice, 0)}, capacidad {f.categoria.lower()}{' (cerca del corte)' if f.en_el_limite == 'si' else ''}. "
            f"Rango de puestos: {f.puesto_desde if ancho == 0 else f'{f.puesto_desde} a {f.puesto_hasta}'}. Firmeza de la lectura: {firmeza}.", "",
            f"- Perfil: {perfil.lower()}. Base {num(f['Base general'], 0)} y actividad en IA {num(f['Actividad en IA'], 0)}",
-           f"- Donde está mejor: {', '.join(texto(i) for i in mejores)}",
-           f"- Donde está más atrás: {', '.join(texto(i) for i in peores)}"]
+           "- Fortalezas frente al país: " + (", ".join(texto(i) for i in fortalezas) or f"ninguna entre los 8 primeros puestos. Lo más alto es {texto(con_datos[0])}"),
+           "- Brechas frente al país: " + (", ".join(texto(i) for i in brechas) or f"ninguna bajo el 8.º puesto. Lo más bajo es {texto(con_datos[-1])}")]
     if sin_casos:
         md.append(f"- Sin casos en: {', '.join(sin_casos)}")
     md.append(f"- Peso de la IA en su ciencia: {num(esp.pct_publicaciones_ia[k])}% de sus publicaciones y {num(esp.pct_proyectos_ia[k])}% de sus proyectos de ANID")
@@ -90,13 +92,15 @@ Una guía rápida para leer el índice región por región. La genera `codigo/7_
 
 Cómo leerlas:
 
-- El perfil compara a la región con las otras de Chile. Dice "arriba" o "abajo" de la mitad solo si se cumple en dos tercios de las simulaciones. Si no se cumple, queda sin certeza
+- El perfil compara a la región con las otras de Chile. Dice "arriba" o "abajo" de la mitad solo si se cumple en dos tercios de las simulaciones. Si no se cumple, queda sin perfil claro
+- "Más" y "menos" es en comparación con las otras regiones. Siempre habrá ocho en la mitad de abajo, aunque todas avancen, así que "menos" no significa que no haya capacidades ni que sean insuficientes
 - La firmeza depende del rango de puestos: alta si abarca hasta 3 puestos, media si abarca de 4 a 6 y baja si abarca más
-- El puesto que aparece junto a cada indicador es solo de ese indicador
+- El puesto que aparece junto a cada indicador es solo de ese indicador. Es una fortaleza si está entre los 8 primeros y una brecha si está más abajo. Se muestran hasta tres de cada una, y una región puede tener menos
+- Las fuentes ven mejor a las universidades que a las empresas. Lo que una empresa desarrolla con fondos propios no aparece
 - Las preguntas son un punto de partida. El índice muestra diferencias, no explica sus causas ni dice qué política funciona
 - No sirve para repartir recursos entre regiones
 
 """
-(RAIZ / "FICHAS.md").write_text(intro + "\n".join(md))
+(RAIZ / "FICHAS.md").write_text(intro + "\n".join(md), encoding="utf-8")
 print(t[["indice", "puesto_desde", "puesto_hasta", "firmeza", "base", "actividad", "perfil", "mas_fuerte", "mas_debil", "casos_de_ia"]].to_string())
 print("\n".join(tabla))

@@ -1,17 +1,17 @@
 region,indice,categoria,puesto_desde,puesto_hasta,firmeza,base,actividad,perfil,mas_fuerte,mas_debil,pct_publicaciones_ia,pct_proyectos_ia,casos_de_ia,pregunta
-Metropolitana,83.9,Alta,1,1,alta,arriba,arriba,Base y actividad,Hogares con internet fija,Estudian tecnología presencial,1.16,5.71,623,¿Cómo se conecta lo que ya existe con los problemas de la región?
-Valparaíso,76.7,Alta,2,3,alta,arriba,arriba,Base y actividad,Proyectos aplicados con IA,Gasto en I+D,2.3,6.87,153,¿Cómo se conecta lo que ya existe con los problemas de la región?
-Biobío,62.8,Alta,2,3,alta,arriba,arriba,Base y actividad,Estudian tecnología presencial,Gasto en I+D,1.05,4.8,95,¿Cómo se conecta lo que ya existe con los problemas de la región?
-Antofagasta,51.7,Intermedia,4,6,alta,arriba,arriba,Base y actividad,Estudian tecnología presencial,Becas en IA,1.54,3.37,16,¿Cómo se conecta lo que ya existe con los problemas de la región?
-Los Ríos,47.7,Intermedia,4,7,media,arriba,arriba,Base y actividad,Doctores entre ocupados,Hogares con internet fija,0.62,2.31,14,¿Cómo se conecta lo que ya existe con los problemas de la región?
-Arica,41.0,Intermedia,5,9,media,arriba,sin certeza,Sin certeza,Gasto en I+D,Becas en IA,0.66,1.63,3,Los datos no alcanzan para ubicarla. ¿Qué muestra cada indicador por separado?
-Magallanes,30.7,Baja,6,11,media,arriba,abajo,Base sin actividad,Hogares con internet fija,Carreras de IA y datos,0.31,1.32,1,¿Qué impide que esa base se convierta en proyectos de IA?
-La Araucanía,29.3,Baja,5,10,media,abajo,arriba,Actividad sin base,Doctores entre ocupados,Gasto en I+D,0.77,2.77,27,¿Quiénes sostienen esa actividad y qué necesitan para que dure?
-Maule,28.7,Baja,5,10,media,abajo,arriba,Actividad sin base,Publicaciones de IA,Gasto en I+D,2.03,4.33,34,¿Quiénes sostienen esa actividad y qué necesitan para que dure?
-Tarapacá,22.3,Baja,9,15,baja,sin certeza,abajo,Sin certeza,Empresas digitales,Gasto en I+D,0.64,0.0,0,Los datos no alcanzan para ubicarla. ¿Qué muestra cada indicador por separado?
-Aysén,21.2,Baja,9,15,baja,abajo,abajo,Poca base y poca actividad,Empresas digitales,Estudian tecnología presencial,0.65,3.33,1,¿Conviene partir por la base o asociarse con una región que ya tenga capacidades?
-Atacama,20.5,Baja,9,15,baja,abajo,abajo,Poca base y poca actividad,Estudian tecnología presencial,Carreras de IA y datos,1.34,1.47,1,¿Conviene partir por la base o asociarse con una región que ya tenga capacidades?
-Coquimbo,19.1,Baja,9,14,media,abajo,abajo,Poca base y poca actividad,Estudian tecnología presencial,Becas en IA,0.57,1.37,4,¿Conviene partir por la base o asociarse con una región que ya tenga capacidades?
-Los Lagos,16.1,Baja,10,15,media,abajo,abajo,Poca base y poca actividad,Empresas digitales,Becas en IA,0.32,3.45,7,¿Conviene partir por la base o asociarse con una región que ya tenga capacidades?
-O'Higgins,14.8,Baja,11,16,media,abajo,abajo,Poca base y poca actividad,Ciencia con IA,Doctores entre ocupados,0.74,6.21,13,¿Conviene partir por la base o asociarse con una región que ya tenga capacidades?
-Ñuble,8.7,Baja,14,16,alta,abajo,abajo,Poca base y poca actividad,Doctores entre ocupados,Hogares con internet fija,0.18,5.41,4,¿Conviene partir por la base o asociarse con una región que ya tenga capacidades?
+Metropolitana,83.9,Alta,1,1,alta,arriba,arriba,Más base y más actividad,Hogares con internet fija,Estudian tecnología presencial,1.16,5.71,623,¿Cómo se conecta lo que ya existe con los problemas de la región?
+Valparaíso,76.7,Alta,2,3,alta,arriba,arriba,Más base y más actividad,Becas en IA,Gasto en I+D,2.3,6.87,153,¿Cómo se conecta lo que ya existe con los problemas de la región?
+Biobío,62.8,Alta,2,3,alta,arriba,arriba,Más base y más actividad,Estudian tecnología presencial,Empresas digitales,1.05,4.8,95,¿Cómo se conecta lo que ya existe con los problemas de la región?
+Antofagasta,51.7,Intermedia,4,6,alta,arriba,arriba,Más base y más actividad,Estudian tecnología presencial,Doctores entre ocupados,1.54,3.37,16,¿Cómo se conecta lo que ya existe con los problemas de la región?
+Los Ríos,47.7,Intermedia,4,7,media,arriba,arriba,Más base y más actividad,Doctores entre ocupados,Hogares con internet fija,0.62,2.31,14,¿Cómo se conecta lo que ya existe con los problemas de la región?
+Arica,41.0,Intermedia,5,9,media,arriba,sin certeza,Sin perfil claro,Gasto en I+D,Proyectos aplicados con IA,0.66,1.63,3,Los datos no alcanzan para ubicarla. ¿Qué muestra cada indicador por separado?
+Magallanes,30.7,Baja,6,11,media,arriba,abajo,Más base y menos actividad,Hogares con internet fija,Proyectos aplicados con IA,0.31,1.32,1,¿Qué impide que esa base se convierta en más proyectos de IA?
+La Araucanía,29.3,Baja,5,10,media,abajo,arriba,Menos base y más actividad,Carreras de IA y datos,Hogares con internet fija,0.77,2.77,27,¿Quiénes sostienen esa actividad y qué necesitan para que dure?
+Maule,28.7,Baja,5,10,media,abajo,arriba,Menos base y más actividad,Publicaciones de IA,Empresas digitales,2.03,4.33,34,¿Quiénes sostienen esa actividad y qué necesitan para que dure?
+Tarapacá,22.3,Baja,9,15,baja,sin certeza,abajo,Sin perfil claro,Empresas digitales,Gasto en I+D,0.64,0.0,0,Los datos no alcanzan para ubicarla. ¿Qué muestra cada indicador por separado?
+Aysén,21.2,Baja,9,15,baja,abajo,abajo,Menos base y menos actividad,Gasto en I+D,Estudian tecnología presencial,0.65,3.33,1,¿Conviene partir por la base o asociarse con una región que ya tenga capacidades?
+Atacama,20.5,Baja,9,15,baja,abajo,abajo,Menos base y menos actividad,Estudian tecnología presencial,Gasto en I+D,1.34,1.47,1,¿Conviene partir por la base o asociarse con una región que ya tenga capacidades?
+Coquimbo,19.1,Baja,9,14,media,abajo,abajo,Menos base y menos actividad,Estudian tecnología presencial,Gasto en I+D,0.57,1.37,4,¿Conviene partir por la base o asociarse con una región que ya tenga capacidades?
+Los Lagos,16.1,Baja,10,15,media,abajo,abajo,Menos base y menos actividad,Proyectos aplicados con IA,Publicaciones de IA,0.32,3.45,7,¿Conviene partir por la base o asociarse con una región que ya tenga capacidades?
+O'Higgins,14.8,Baja,11,16,media,abajo,abajo,Menos base y menos actividad,Ciencia con IA,Doctores entre ocupados,0.74,6.21,13,¿Conviene partir por la base o asociarse con una región que ya tenga capacidades?
+Ñuble,8.7,Baja,14,16,alta,abajo,abajo,Menos base y menos actividad,Doctores entre ocupados,Publicaciones de IA,0.18,5.41,4,¿Conviene partir por la base o asociarse con una región que ya tenga capacidades?

@@ -26,16 +26,15 @@ El puesto dice poco por sí solo. Lo más útil es ver con qué cuenta cada regi
 
 | Perfil | Regiones | Pregunta |
 |---|---|---|
-| Base y actividad | Metropolitana, Valparaíso, Biobío, Antofagasta, Los Ríos | ¿Cómo se conecta lo que ya existe con los problemas de la región? |
-| Base sin actividad | Magallanes | ¿Qué impide que esa base se convierta en proyectos de IA? |
-| Actividad sin base | La Araucanía, Maule | ¿Quiénes sostienen esa actividad y qué necesitan para que dure? |
-| Poca base y poca actividad | Aysén, Atacama, Coquimbo, Los Lagos, O'Higgins, Ñuble | ¿Conviene partir por la base o asociarse con una región que ya tenga capacidades? |
-| Sin certeza | Arica y Parinacota, Tarapacá | Los datos no alcanzan para ubicarla. ¿Qué muestra cada indicador por separado? |
+| Más base y más actividad | Metropolitana, Valparaíso, Biobío, Antofagasta, Los Ríos | ¿Cómo se conecta lo que ya existe con los problemas de la región? |
+| Más base y menos actividad | Magallanes | ¿Qué impide que esa base se convierta en más proyectos de IA? |
+| Menos base y más actividad | La Araucanía, Maule | ¿Quiénes sostienen esa actividad y qué necesitan para que dure? |
+| Menos base y menos actividad | Aysén, Atacama, Coquimbo, Los Lagos, O'Higgins, Ñuble | ¿Conviene partir por la base o asociarse con una región que ya tenga capacidades? |
+| Sin perfil claro | Arica y Parinacota, Tarapacá | Los datos no alcanzan para ubicarla. ¿Qué muestra cada indicador por separado? |
 
+"Más" y "menos" es en comparación con las otras regiones de Chile, no una medida de si las capacidades alcanzan. "Sin perfil claro" significa que la región cambia de lado según los supuestos.
 
-"Sin certeza" significa que la región cambia de lado según los supuestos, así que no se le asigna un perfil.
-
-En [FICHAS.md](FICHAS.md) hay una ficha por región con sus puntos fuertes, los más débiles, los casos detrás de los números y una pregunta para partir la conversación.
+En [FICHAS.md](FICHAS.md) hay una ficha por región con sus fortalezas y brechas frente al país, los casos detrás de los números y una pregunta para partir la conversación.
 
 El índice muestra diferencias. No explica sus causas, no dice qué política funciona y no está hecho para repartir recursos.
 
