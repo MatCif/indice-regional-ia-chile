@@ -183,6 +183,7 @@ Para probar otros pesos, cambia `datos/pesos.csv` y vuelve a correr los pasos 3,
 - `datos/pesos.csv`: peso de cada indicador
 - `datos/diccionario.csv`: qué significa cada columna y de dónde sale
 - `codigo/regla_ia.py`: la regla que decide si un proyecto es de IA
+- `codigo/extraer_*.py`: cómo se obtuvieron los datos del Censo, la matrícula, las empresas, el gasto en I+D y las publicaciones desde los archivos originales
 - `datos/validacion_externa.csv`: datos que el índice no usa y sirven para contrastarlo
 - `validacion/`: muestra de 100 proyectos para que dos personas revisen la regla
 - `resultados/`: índice con su rango de puestos, indicadores, totales, especialización, sensibilidad, comparaciones y gráfico
@@ -195,7 +196,6 @@ Para probar otros pesos, cambia `datos/pesos.csv` y vuelve a correr los pasos 3,
 - [ ] Separar los proyectos según su tipo: desarrollo de IA, IA aplicada, investigación sobre IA y redes o formación
 - [ ] Probar el índice con datos antiguos y ver si anticipa la actividad en IA de los años siguientes
 - [ ] Reemplazar empresas digitales por empresas de software y servicios informáticos
-- [ ] Subir el código que extrae los datos del Censo y de la matrícula
 
 ## Autoría y licencia
 

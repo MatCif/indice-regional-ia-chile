@@ -6,9 +6,9 @@ De dónde sale cada dato, cómo se calculó y qué hay que tener en cuenta al us
 
 | Indicador | Fuente | Período | Cálculo | ¿Se puede repetir con el código? |
 |---|---|---|---|---|
-| Hogares con internet fija | INE, Censo 2024 | 2024 | Hogares con internet fija sobre hogares con respuesta válida | No todavía |
-| Doctores entre ocupados | INE, Censo 2024 | 2024 | Ocupados con doctorado por cada mil ocupados | No todavía |
-| Estudian tecnología presencial | SIES, matrícula | 2025 | Matrícula presencial del área Tecnología por cada mil habitantes | No todavía |
+| Hogares con internet fija | INE, Censo 2024 | 2024 | Hogares con internet fija sobre hogares con respuesta válida | Sí, con la base pública |
+| Doctores entre ocupados | INE, Censo 2024 | 2024 | Ocupados con doctorado por cada mil ocupados | Sí, con la base pública |
+| Estudian tecnología presencial | SIES, matrícula | 2025 | Matrícula presencial del área Tecnología por cada mil habitantes | Sí, con el archivo oficial |
 | Carreras de IA y datos | SIES, oferta académica | 2026 | Programas distintos con IA o ciencia de datos en el nombre, por cada 100 mil habitantes | Sí, desde la lista de programas |
 | Becas en IA | ANID | 2016 a 2025 | Becas de magíster y doctorado en IA que se estudian en la región, por cada 100 mil habitantes | Sí, completo |
 | Ciencia con IA | ANID | 2021 a 2025 | Proyectos científicos con IA por cada 100 mil habitantes | Sí, completo |
@@ -23,9 +23,9 @@ La población es la censada en 2024. Todos los indicadores tienen dato para las 
 
 ### Censo de Población y Vivienda 2024 (INE)
 
-- Qué se usa: población, ocupados, ocupados con doctorado, y hogares con internet fija y con computador. En la base de hogares son las variables `p15d_serv_internet_fija` y `p15b_serv_compu`.
+- Qué se usa: población, ocupados, ocupados con doctorado, y hogares con internet fija y con computador. En la base de hogares son las variables `p15d_serv_internet_fija` y `p15b_serv_compu`. En la de personas, los ocupados tienen `sit_fuerza_trabajo` igual a 1 y el doctorado es `cine11` igual a 11.
 - Dónde está: [censo2024.cl](https://www.censo2024.cl). El INE publicó la [base de datos](https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2025/12/04/ine-publica-base-de-datos-del-censo-de-poblaci%C3%B3n-y-vivienda-2024) en diciembre de 2025.
-- Comprobación: la suma de las 16 regiones da 18.480.432 personas, igual que la cifra oficial.
+- Comprobación: `codigo/extraer_censo.py` repite los cinco datos desde las bases del INE y coinciden en las 16 regiones. La suma da 18.480.432 personas, igual que la cifra oficial.
 - Cuidado: internet fija es menos frecuente que el acceso total, porque muchos hogares solo usan internet móvil. El doctorado se cuenta en la región donde vive la persona.
 
 ### Matrícula y oferta académica (SIES, Subsecretaría de Educación Superior)
@@ -33,6 +33,7 @@ La población es la censada en 2024. Todos los indicadores tienen dato para las 
 - Qué se usa: matrícula 2025 del área del conocimiento Tecnología en modalidad presencial, y los programas de la oferta 2026.
 - Dónde está: [mifuturo.cl](https://www.mifuturo.cl), sección de bases de datos.
 - Tratamiento: la matrícula se asigna a la región de la sede. En la oferta, el mismo programa de una institución cuenta una vez por región. La lista está en `datos/programas_ia_datos_2026.csv`.
+- Comprobación: `codigo/extraer_matricula.py` repite la matrícula desde el archivo del SIES publicado en julio de 2025 y coincide en las 16 regiones.
 - Cuidado: cuenta programas y no estudiantes. No revisa las mallas y puede incluir programas en línea.
 
 ### Proyectos adjudicados (ANID)

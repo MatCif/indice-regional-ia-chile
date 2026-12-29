@@ -186,7 +186,6 @@ El índice completo se parece más a las publicaciones de IA que cualquiera de l
 - La regla dice si un proyecto tiene relación con la IA, no de qué tipo. Desarrollar un modelo, aplicarlo a incendios, estudiar sus efectos sociales o crear una red internacional cuentan igual.
 - La lista de proyectos todavía no tiene una revisión humana independiente.
 - Con 16 regiones, las correlaciones son una referencia y no una prueba.
-- La extracción de los datos del Censo y de la matrícula todavía no está en código.
 - El autor trabaja en Los Ríos. Por eso se publica cómo queda esa región en cada versión alternativa: 5.ª en 25, 4.ª en 4, 6.ª en 3 y 7.ª en una.
 
 El detalle de cada fuente está en [FUENTES.md](FUENTES.md) y el porqué de cada decisión en [DECISIONES.md](DECISIONES.md).
