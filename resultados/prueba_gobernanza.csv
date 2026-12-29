@@ -1,0 +1,17 @@
+region,indice,puesto,categoria,gobernanza,indice_con_gobernanza,puesto_con_gobernanza,categoria_con_gobernanza,indice_si_se_confirma,categoria_si_se_confirma
+Metropolitana,83.9,1,Alta,100,87.9,1,Alta,87.9,Alta
+Valparaíso,76.7,2,Alta,50,70.0,3,Alta,82.5,Alta
+Biobío,62.8,3,Alta,100,72.1,2,Alta,72.1,Alta
+Antofagasta,51.7,4,Intermedia,100,63.8,4,Alta,63.8,Alta
+Los Ríos,47.7,5,Intermedia,100,60.7,5,Alta,60.7,Alta
+Arica,41.0,6,Intermedia,100,55.7,6,Intermedia,55.7,Intermedia
+Magallanes,30.7,7,Baja,50,35.5,12,Intermedia,35.5,Intermedia
+La Araucanía,29.3,8,Baja,50,34.5,13,Baja,34.5,Baja
+Maule,28.7,9,Baja,100,46.5,7,Intermedia,46.5,Intermedia
+Tarapacá,22.3,10,Baja,100,41.7,8,Intermedia,41.7,Intermedia
+Aysén,21.2,11,Baja,0,15.9,16,Baja,15.9,Baja
+Atacama,20.5,12,Baja,50,27.9,15,Baja,40.4,Intermedia
+Coquimbo,19.1,13,Baja,100,39.3,9,Intermedia,39.3,Intermedia
+Los Lagos,16.1,14,Baja,100,37.1,10,Intermedia,37.1,Intermedia
+O'Higgins,14.8,15,Baja,100,36.1,11,Intermedia,36.1,Intermedia
+Ñuble,8.7,16,Baja,100,31.5,14,Baja,31.5,Baja

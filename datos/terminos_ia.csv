@@ -1,0 +1,40 @@
+termino_es,termino_en,tipo,respaldo
+inteligencia artificial,artificial intelligence,central,Nombre del campo
+IA,AI,central,Nombre del campo
+aprendizaje automático,machine learning,central,"OCDE 2021, ejemplo"
+visión por computador,computer vision,central,"OCDE 2021, ejemplo"
+visión artificial,artificial vision,central,Traducción de computer vision
+,machine vision,central,Propio
+aprendizaje por refuerzo,reinforcement learning,central,"AI Watch 2020, lista de términos"
+máquina de soporte vectorial,support vector machine,central,"AI Watch 2020, lista de términos"
+,deep learning,central,"AI Watch 2020, lista de términos"
+red neuronal artificial,artificial neural network,central,"AI Watch 2020, lista de términos"
+red neuronal convolucional,convolutional neural network,central,"AI Watch 2020, lista de términos"
+red neuronal recurrente,recurrent neural network,central,"AI Watch 2020, lista de términos"
+red neuronal profunda,deep neural network,central,"AI Watch 2020, lista de términos"
+,graph neural network,central,Propio
+,physics informed neural network,central,Propio
+procesamiento de lenguaje natural,natural language processing,central,"AI Watch 2020, área de la taxonomía"
+IA generativa,generative AI,central,Nombre del campo
+inteligencia computacional,computational intelligence,central,Propio
+,federated learning,central,Propio
+,random forest,central,Propio
+,XGBoost,central,Propio
+modelo de lenguaje,large language model,central,Propio
+,ChatGPT,central,Propio
+red neuronal,neural network,ambiguo,"OCDE 2021, ejemplo"
+aprendizaje profundo,,ambiguo,"Traducción de deep learning, que en educación significa otra cosa"
+aprendizaje por transferencia,transfer learning,ambiguo,"AI Watch 2020, lista de términos"
+reconocimiento de patrones,pattern recognition,ambiguo,"AI Watch 2020, lista de términos"
+reconocimiento facial,face recognition,ambiguo,"AI Watch 2020, lista de términos"
+reconocimiento de voz,speech recognition,ambiguo,"AI Watch 2020, lista de términos"
+reconocimiento de imágenes,image recognition,ambiguo,Propio
+modelo predictivo,predictive model,ambiguo,Propio
+chatbot,chatbot,ambiguo,"AI Watch 2020, lista de términos"
+asistente virtual,virtual assistant,ambiguo,Propio
+,conversational agent,ambiguo,Propio
+agente inteligente,,ambiguo,"AI Watch 2020, lista de términos"
+sistema inteligente,intelligent system,ambiguo,Propio
+minería de texto,text mining,ambiguo,"AI Watch 2020, lista de términos"
+análisis de sentimiento,sentiment analysis,ambiguo,"AI Watch 2020, lista de términos"
+,language model,ambiguo,Propio

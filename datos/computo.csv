@@ -1,0 +1,5 @@
+region,institucion,equipo,tarjetas_gpu,modelo,estado_dic_2026,fuente
+Arica,Universidad de Tarapacá,Centro de supercómputo,96,NVIDIA H200,por abrir (anunciado para enero de 2027),Vilas Radio (diciembre de 2026) y Unholster (agosto de 2026)
+Los Ríos,Universidad Austral de Chile,Patagón,15,"8 A100, 3 L40, 3 A4000 y 1 RTX PRO 6000",funcionando,https://patagon.uach.cl/patagon/especificaciones-tecnicas
+Metropolitana,Universidad de Chile (NLHPC),Leftraru Epu,12,AMD Instinct MI210,funcionando,https://www.decidechile.cl/estado/gpu
+Biobío,Universidad del Bío-Bío,Pewma,8,NVIDIA A100,funcionando,https://pewma.ubiobio.cl y Unholster

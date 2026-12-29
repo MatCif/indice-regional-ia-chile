@@ -1,9 +1,11 @@
-indicador,nombre,unidad,dimension,peso_dimension,peso_dentro
-internet,Hogares con internet fija,%,Conexión,0.25,1
-doctores,Doctores entre ocupados,por mil,Talento,0.25,0.333333
-tecnologia,Estudian tecnología presencial,por mil hab.,Talento,0.25,0.333333
-carreras,Carreras de IA y datos,por 100 mil,Talento,0.25,0.333333
-investigacion,Ciencia con IA,por 100 mil,Investigación,0.25,0.5
-becas,Becas en IA,por 100 mil,Investigación,0.25,0.5
-innovacion,Proyectos aplicados con IA,por 100 mil,Innovación,0.25,0.5
-empresas,Empresas digitales,por mil,Innovación,0.25,0.5
+indicador,nombre,unidad,dimension,tema_ilia,peso
+internet,Hogares con internet fija,%,Base general,Infraestructura,0.1
+doctores,Doctores entre ocupados,por mil,Base general,Talento humano avanzado,0.1
+tecnologia,Estudian tecnología presencial,por mil hab.,Base general,Formación profesional,0.1
+gasto_id,Gasto en I+D,miles $ hab.,Base general,Innovación y desarrollo,0.1
+empresas,Empresas digitales,por mil,Base general,Innovación y desarrollo,0.1
+carreras,Carreras de IA y datos,por 100 mil,Actividad en IA,Formación profesional,0.1
+becas,Becas en IA,por 100 mil,Actividad en IA,Talento humano avanzado,0.1
+investigacion,Ciencia con IA,por 100 mil,Actividad en IA,Investigación,0.1
+publicaciones,Publicaciones de IA,por 100 mil,Actividad en IA,Investigación,0.1
+innovacion,Proyectos aplicados con IA,por 100 mil,Actividad en IA,Innovación y desarrollo,0.1

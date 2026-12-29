@@ -1,0 +1,5 @@
+estructura,indicadores,ancho_del_rango_indice,ancho_del_rango_actividad,correlacion_con_la_actual,mismas_seis_primeras
+"Actual, diez indicadores",10,3.69,5.12,1.0,si
+Proyectos científicos y aplicados en un solo indicador,9,3.81,5.19,1.0,si
+Sin becas,9,3.88,5.31,0.99,si
+Proyectos en un solo indicador y sin becas,8,4.06,5.12,0.99,si

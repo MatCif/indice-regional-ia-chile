@@ -1,0 +1,6 @@
+variable_por_100_mil_habitantes,regiones,correlacion_de_rangos,correlacion_sin_la_Metropolitana
+publicaciones_total,16,0.81,0.83
+jornadas_academicas_2024,16,0.86,0.83
+ordenes_compra_ia,15,-0.05,-0.21
+"publicaciones_ia, comparadas con el índice sin ese indicador",16,0.87,0.88
+"indice_regional_de_innovacion_2017, en puntaje",15,0.64,0.56

@@ -6,7 +6,27 @@ ocupados,Personas ocupadas,INE Censo 2024,2024
 ocupados_con_doctorado,Personas ocupadas con grado de doctor,INE Censo 2024,2024
 hogares_internet_fija_pct,Porcentaje de hogares con internet fija,INE Censo 2024,2024
 matricula_tecnologia_presencial,Estudiantes presenciales del área Tecnología según región de la sede,SIES Mineduc,2025
-carreras_ia_datos,Programas distintos de IA o ciencia de datos con oferta vigente. Clasificados por nombre,SIES Mineduc,oferta vigente
-becas_posgrado_ia,Becas ANID de posgrado con mención explícita de IA según región de origen,ANID,2016-2025
+carreras_ia_datos,"Programas distintos con IA o ciencia de datos en el nombre, en becas_y_carreras_ia.csv",SIES Mineduc,oferta 2026
+becas_posgrado_ia,"Becas ANID de magíster y doctorado en IA que se estudian en Chile, según la región de la universidad, en becas_y_carreras_ia.csv",ANID,2016-2025
+becas_posgrado_total,"Total de becas ANID de magíster y doctorado que se estudian en Chile, en becas_y_carreras_ia.csv",ANID,2016-2025
 empresas_info_comunicaciones,Empresas del rubro J Información y comunicaciones,SII,2024
 empresas_total,Total de empresas,SII,2024
+jornadas_academicas_2024,Jornadas académicas completas equivalentes. Solo para contraste,SIES Mineduc,2024
+ordenes_compra_ia,"Órdenes de compra clasificadas como IA de forma automática. Solo para contraste, sin dato para Magallanes",Mercado Público,2016-2025
+publicaciones_ia,"Publicaciones con tema principal de IA y autores de la región, en publicaciones_ia.csv",OpenAlex,2020-2024
+publicaciones_ia_fraccional,"Lo mismo, repartiendo cada publicación entre las regiones de sus autores, en publicaciones_ia.csv",OpenAlex,2020-2024
+publicaciones_total,"Publicaciones de cualquier tema, con ponencias, en publicaciones_ia.csv",OpenAlex,2020-2024
+hogares_computador_pct,Porcentaje de hogares con computador. Solo para probar otra forma de calcular el índice,INE Censo 2024,2024
+publicaciones_ia_2022_2024,"Publicaciones de IA de los años recientes, en publicaciones_ia.csv. Solo para probar otra forma",OpenAlex,2022-2024
+becas_posgrado_ia_2021_2025,"Becas en IA de los años recientes, en becas_y_carreras_ia.csv. Solo para probar otra forma",ANID,2021-2025
+gasto_id_millones,"Gasto en I+D ejecutado en la región, en millones de pesos de 2023, en gasto_id_region.csv","Encuesta de I+D, Ministerio de Ciencia e INE",2023
+unidades,"Unidades que declaran gasto en la región, en gasto_id_region.csv","Encuesta de I+D, Ministerio de Ciencia e INE",2023
+unidades_efectivas,Cuántas unidades del mismo tamaño darían la misma concentración del gasto. Se usa para el rango de puestos,"Encuesta de I+D, Ministerio de Ciencia e INE",2023
+pct_tres_mayores,Porcentaje del gasto que concentran las tres unidades más grandes,"Encuesta de I+D, Ministerio de Ciencia e INE",2023
+iri_2017,"Puntaje del Índice Regional de Innovación, en iri_2017.csv. Solo para contraste",Villarroel y Albis 2024,2017
+estrategia_vigente,"Si hay estrategia regional de innovación o CTCI vigente, en gobernanza.csv. No suma puntaje",Consejo CTCI y gobiernos regionales,diciembre 2026
+comite_regional,"Si el Comité Regional de CTCI está conformado, en gobernanza.csv. No suma puntaje",Consejo CTCI,diciembre 2024
+menciona_ia,"Si la estrategia menciona la inteligencia artificial, en gobernanza.csv. Revisión incompleta","Consejo CTCI, gobiernos regionales e IICA",diciembre 2026
+proyectos_totales,"Proyectos adjudicados por ANID de cualquier tema, en proyectos_totales.csv. Para calcular el porcentaje de IA",ANID,2021-2025
+carreras_solo_ia,"Programas distintos que nombran la IA, sin contar los de datos, en becas_y_carreras_ia.csv",SIES,2026
+tarjetas_gpu,"Tarjetas de cómputo de cada centro universitario documentado, en computo.csv. No suma puntaje",Unholster y sitios de las universidades,2026

@@ -1,0 +1,11 @@
+,nombre,peso_asignado_pct,influencia_real_pct,correlacion_con_el_resto,correlacion_sin_la_Metropolitana
+internet,Hogares con internet fija,10.0,9.44,0.49,0.34
+doctores,Doctores entre ocupados,10.0,8.38,0.62,0.55
+tecnologia,Estudian tecnología presencial,10.0,8.22,0.52,0.62
+gasto_id,Gasto en I+D,10.0,6.76,0.45,0.23
+empresas,Empresas digitales,10.0,9.53,0.69,0.52
+carreras,Carreras de IA y datos,10.0,9.67,0.83,0.7
+becas,Becas en IA,10.0,11.09,0.76,0.7
+investigacion,Ciencia con IA,10.0,12.81,0.83,0.75
+publicaciones,Publicaciones de IA,10.0,11.28,0.76,0.82
+innovacion,Proyectos aplicados con IA,10.0,12.83,0.79,0.74
